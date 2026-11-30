@@ -46,7 +46,7 @@ This project builds an **Explainable Urban Air Quality Forecasting and Health Ad
 ## 🏗️ System Workflow
 
 <p align="center">
-  <img src="workflow_flowchart.jpg" alt="System Workflow: Explainable Urban Air Quality Forecasting and Health Advisory System" width="96%">
+  <img src="workflow_flowchart.jpeg" alt="System Workflow: Explainable Urban Air Quality Forecasting and Health Advisory System" width="96%">
 </p>
 
 ---
