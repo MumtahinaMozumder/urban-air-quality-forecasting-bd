@@ -27,7 +27,7 @@ Existing air quality platforms fall short in three critical ways:
 
 This project builds an **Explainable Urban Air Quality Forecasting and Health Advisory System** in Python that predicts **PM<sub>2.5</sub> concentrations 1, 6, 12, and 24 hours ahead**, translates results into **US EPA Air Quality Index (AQI)** health guidance, and uses **SHAP** alongside a weather **"What-If" Simulator** to make every forecast transparent.
 
-> **Current Stage:** Initial Proposal & System Architecture *(Submitted November 30, 2026)*. Data ingestion scripts, trained models, and the live Streamlit application will be added during implementation.
+> **Current Stage:** Initial Proposal & System Architecture. Data ingestion scripts, trained models, and the live Streamlit application will be added during implementation.
 
 ---
 
