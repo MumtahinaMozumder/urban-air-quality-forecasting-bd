@@ -65,6 +65,29 @@ This project builds and deploys an **Explainable Urban Air Quality Forecasting a
 > **Key Takeaway:** Tree-based gradient boosting (**XGBoost**) dominates short- and medium-term forecasting (+1h to +12h), while the deep learning sequence model (**LSTM**) slightly outperforms on +24h MAE—motivating the app's **Auto (Best per Horizon)** routing.
 
 ---
+### 📈 Visual Diagnostics & Explainability
+
+<p align="center">
+  <img src="reports/benchmark_comparison.png" alt="Model Benchmark Comparison" width="48%">
+  <img src="reports/shap_summary_24h.png" alt="Global SHAP Feature Importance (+24h)" width="48%">
+</p>
+
+<details>
+<summary><b>Click to view additional diagnostic plots (Actual vs. Predicted, Confusion Matrices, LSTM Loss)</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="reports/actual_vs_predicted.png" alt="Actual vs Predicted PM2.5" width="90%">
+</p>
+<p align="center">
+  <img src="reports/confusion_matrices.png" alt="US EPA AQI Confusion Matrices" width="90%">
+</p>
+<p align="center">
+  <img src="reports/lstm_loss_curve.png" alt="LSTM Training vs Validation Loss" width="75%">
+</p>
+
+</details>
 
 ## 🏗️ System Workflow
 
