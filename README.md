@@ -67,24 +67,34 @@ This project builds and deploys an **Explainable Urban Air Quality Forecasting a
 ---
 ### 📈 Visual Diagnostics & Explainability
 
+#### Model Benchmark Comparison (MAE, RMSE & R²)
 <p align="center">
-  <img src="reports/benchmark_comparison.png" alt="Model Benchmark Comparison" width="48%">
-  <img src="reports/shap_summary_24h.png" alt="Global SHAP Feature Importance (+24h)" width="48%">
+  <img src="reports/fig1_benchmark_comparison.png" alt="Model Benchmark Comparison (MAE, RMSE, R2)" width="96%">
+</p>
+
+#### US EPA AQI Confusion Matrices (+1h & +24h XGBoost)
+<p align="center">
+  <img src="reports/fig3_confusion_matrix_aqi.png" alt="US EPA AQI Confusion Matrices (+1h and +24h XGBoost)" width="96%">
+</p>
+
+#### Global SHAP Feature Importance (+24h)
+<p align="center">
+  <img src="reports/shap_summary_24h.png" alt="Global SHAP Feature Importance (+24h)" width="80%">
 </p>
 
 <details>
-<summary><b>Click to view additional diagnostic plots (Actual vs. Predicted, Confusion Matrices, LSTM Loss)</b></summary>
+<summary><b>Click to view additional diagnostics (Actual vs. Predicted & LSTM Loss Curve)</b></summary>
 
 <br>
 
+**Actual vs. Predicted PM<sub>2.5</sub> Trajectory & Scatter**
 <p align="center">
-  <img src="reports/actual_vs_predicted.png" alt="Actual vs Predicted PM2.5" width="90%">
+  <img src="reports/fig2_actual_vs_predicted.png" alt="Actual vs Predicted PM2.5" width="96%">
 </p>
+
+**LSTM Multi-Horizon Training vs. Validation Loss**
 <p align="center">
-  <img src="reports/confusion_matrices.png" alt="US EPA AQI Confusion Matrices" width="90%">
-</p>
-<p align="center">
-  <img src="reports/lstm_loss_curve.png" alt="LSTM Training vs Validation Loss" width="75%">
+  <img src="reports/fig4_lstm_training_curve.png" alt="LSTM Training vs Validation Loss Curve" width="75%">
 </p>
 
 </details>
